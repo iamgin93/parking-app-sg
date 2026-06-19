@@ -18,7 +18,7 @@ export async function cachePlugin(app: FastifyInstance) {
   const client = new Redis(redisUrl);
 
   client.on("error", (err) => {
-    app.log.error("Redis connection error:", err);
+    app.log.error({ err }, "Redis connection error");
   });
 
   client.on("connect", () => {
