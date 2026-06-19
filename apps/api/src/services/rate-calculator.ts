@@ -26,6 +26,11 @@ function parseTimeToMinutes(time: string): number {
   return parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
 }
 
+function parseEndTimeToMinutes(time: string): number {
+  if (time === "00:00") return 1440;
+  return parseTimeToMinutes(time);
+}
+
 function getRatePeriodsForDay(rate: RateStructureUnion, dayType: "weekday" | "weekend"): RatePeriod[] {
   switch (rate.operatorType) {
     case "hdb":
@@ -103,7 +108,7 @@ function findRatePeriodForTime(
   for (const rp of ratePeriods) {
     if (rp.vehicle && rp.vehicle !== vehicleType) continue;
     const rpStart = parseTimeToMinutes(rp.start);
-    const rpEnd = parseTimeToMinutes(rp.end);
+    const rpEnd = parseEndTimeToMinutes(rp.end);
     if (timeMinutes >= rpStart && timeMinutes < rpEnd) {
       return rp;
     }
@@ -113,7 +118,8 @@ function findRatePeriodForTime(
 
 function calculateBlockCost(durationMinutes: number, ratePeriod: RatePeriod): number {
   if (ratePeriod.flatRate != null) {
-    return ratePeriod.flatRate;
+    const windowDuration = parseEndTimeToMinutes(ratePeriod.end) - parseTimeToMinutes(ratePeriod.start);
+    return windowDuration > 0 ? ratePeriod.flatRate * (durationMinutes / windowDuration) : ratePeriod.flatRate;
   }
   if (ratePeriod.per30Min != null) {
     const blocks = Math.ceil(durationMinutes / 30);
@@ -191,7 +197,7 @@ function splitDayAtRateBoundaries(
       };
     }
 
-    const rpEnd = parseTimeToMinutes(rp.end);
+    const rpEnd = parseEndTimeToMinutes(rp.end);
     const segmentEnd = Math.min(rpEnd, dayEndMinutes);
     const segmentDuration = segmentEnd - pos;
 
@@ -274,6 +280,37 @@ function calculateExcessAfterEarlyBird(
   return { ok: true, costPeriods, totalCost };
 }
 
+function validateRateStructure(rate: RateStructureUnion, carparkId?: string): RateCalculationError | null {
+  if (rate.operatorType === "hdb" || rate.operatorType === "ura" || rate.operatorType === "mall") {
+    if (rate.weekday.length === 0) {
+      return buildError("UNPARSEABLE_RATE", `${rate.operatorType} rate has empty weekday periods`, carparkId);
+    }
+    if (rate.weekend.length === 0) {
+      return buildError("UNPARSEABLE_RATE", `${rate.operatorType} rate has empty weekend periods`, carparkId);
+    }
+  }
+  if (rate.operatorType === "office") {
+    if (rate.weekday.length === 0) {
+      return buildError("UNPARSEABLE_RATE", "office rate has empty weekday periods", carparkId);
+    }
+    if (rate.weekend != null && rate.weekend.length === 0) {
+      return buildError("UNPARSEABLE_RATE", "office rate has empty weekend periods", carparkId);
+    }
+  }
+  if (rate.operatorType === "private") {
+    if (rate.perEntryFlatRate == null && (!rate.weekday || rate.weekday.length === 0) && (!rate.weekend || rate.weekend.length === 0)) {
+      return buildError("UNPARSEABLE_RATE", "private rate has no perEntryFlatRate and no rate periods", carparkId);
+    }
+    if (rate.weekday != null && rate.weekday.length === 0) {
+      return buildError("UNPARSEABLE_RATE", "private rate has empty weekday periods", carparkId);
+    }
+    if (rate.weekend != null && rate.weekend.length === 0) {
+      return buildError("UNPARSEABLE_RATE", "private rate has empty weekend periods", carparkId);
+    }
+  }
+  return null;
+}
+
 export function calculateParkingCost(
   input: RateCalculatorInput
 ): RateCalculatorOutput | RateCalculationError {
@@ -283,6 +320,9 @@ export function calculateParkingCost(
   const appliedRules: string[] = [];
   const notes: string[] = [];
   let conditionalFree = false;
+
+  const validationError = validateRateStructure(rate, carparkId);
+  if (validationError) return validationError;
 
   if (durationMinutes < 0) {
     return buildError("INVALID_DURATION", "Duration cannot be negative", carparkId);
@@ -391,7 +431,7 @@ export function calculateParkingCost(
     const enterBeforeMinutes = parseTimeToMinutes(earlyBird.enterBefore);
 
     if (entryMinutes < enterBeforeMinutes) {
-      const untilMinutes = parseTimeToMinutes(earlyBird.until);
+      const untilMinutes = parseEndTimeToMinutes(earlyBird.until);
       const effectiveStartDayMinutes = effectiveStart.getHours() * 60 + effectiveStart.getMinutes();
       const effectiveStartDate = effectiveStart.getDate();
       const startDateDay = startDate.getDate();
@@ -402,7 +442,6 @@ export function calculateParkingCost(
         ebDuration = Math.min(untilMinutes - effectiveStartDayMinutes, effectiveDuration);
         usedEarlyBird = true;
       } else if (effectiveStartDate !== startDateDay) {
-        usedEarlyBird = true;
         ebDuration = 0;
       } else {
         ebDuration = 0;
@@ -459,6 +498,11 @@ export function calculateParkingCost(
       costPeriods.push(...result.periods);
       totalCost += result.periods.reduce((sum, p) => sum + p.cost, 0);
     }
+  }
+
+  if (rate.operatorType === "private" && rate.perEntryFlatRate != null && totalCost < rate.perEntryFlatRate) {
+    totalCost = rate.perEntryFlatRate;
+    appliedRules.push(`Per-entry minimum of $${rate.perEntryFlatRate} applied`);
   }
 
   const dailyCap = getDailyCap(rate);
