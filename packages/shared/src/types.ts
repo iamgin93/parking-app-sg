@@ -47,9 +47,9 @@ export interface Carpark {
 export interface RateCard {
   id: string;
   carparkId: string;
-  rates: RateStructure;
-  effectiveFrom: string; // ISO date
-  effectiveTo: string | null; // null = currently active
+  rates: RateStructureUnion;
+  effectiveFrom: string;
+  effectiveTo: string | null;
   source: string | null;
   verifiedAt: string | null;
 }
@@ -63,9 +63,57 @@ export interface RateStructure {
   gracePeriodMinutes?: number;
 }
 
+export type RateStructureUnion = HdbRate | UraRate | MallRate | OfficeRate | PrivateRate;
+
+export interface HdbRate {
+  operatorType: "hdb";
+  weekday: RatePeriod[];
+  weekend: RatePeriod[];
+  freeParking?: FreeParkingRules;
+}
+
+export interface UraRate {
+  operatorType: "ura";
+  weekday: RatePeriod[];
+  weekend: RatePeriod[];
+  freeParking?: FreeParkingRules;
+}
+
+export interface SpendRebate {
+  minSpend: number;
+  freeMinutes: number;
+}
+
+export interface MallRate {
+  operatorType: "mall";
+  weekday: RatePeriod[];
+  weekend: RatePeriod[];
+  earlyBird?: EarlyBirdRule;
+  dailyCap?: number;
+  spendRebate?: SpendRebate;
+  gracePeriodMinutes?: number;
+}
+
+export interface OfficeRate {
+  operatorType: "office";
+  earlyBird?: EarlyBirdRule;
+  afterEarlyBird?: RatePeriod[];
+  weekday: RatePeriod[];
+  weekend?: RatePeriod[];
+  gracePeriodMinutes?: number;
+}
+
+export interface PrivateRate {
+  operatorType: "private";
+  weekday?: RatePeriod[];
+  weekend?: RatePeriod[];
+  perEntryFlatRate?: number;
+  dailyCap?: number;
+}
+
 export interface RatePeriod {
-  start: string; // "HH:mm" format
-  end: string; // "HH:mm" format
+  start: string;
+  end: string;
   vehicle?: VehicleType;
   per30Min?: number;
   perHour?: number;
@@ -80,9 +128,9 @@ export interface FreeParkingRules {
 }
 
 export interface EarlyBirdRule {
-  enterBefore: string; // "HH:mm"
+  enterBefore: string;
   flatRate: number;
-  until: string; // "HH:mm"
+  until: string;
 }
 
 // ─── Availability ────────────────────────────────────────────────
@@ -109,10 +157,12 @@ export interface ParkingSearchResult {
 
 export interface CostBreakdown {
   totalCost: number;
-  currency: string;
+  currency: "SGD";
   durationMinutes: number;
   periods: CostPeriod[];
   appliedRules: string[];
+  notes: string[];
+  conditionalFree: boolean;
 }
 
 export interface CostPeriod {
@@ -131,6 +181,26 @@ export type VehicleType = "car" | "motorcycle" | "heavy_vehicle";
 export type PaymentMethod = "cashcard" | "nets" | "credit_card" | "coupon";
 
 export type SortBy = "cost" | "distance" | "walking_time";
+
+// ─── Rate Calculator ──────────────────────────────────────────────
+
+export interface RateCalculatorInput {
+  rateCard: RateCard;
+  startTime: string;
+  durationMinutes: number;
+  vehicleType?: VehicleType;
+}
+
+export interface RateCalculatorOutput {
+  breakdown: CostBreakdown;
+  warnings: string[];
+}
+
+export interface RateCalculationError {
+  code: "UNPARSEABLE_RATE" | "INVALID_DURATION" | "MISSING_RATE_PERIOD";
+  message: string;
+  carparkId?: string;
+}
 
 // ─── API Response Types ──────────────────────────────────────────
 
