@@ -332,6 +332,13 @@ describe("Rate Calculator", () => {
       const bd = breakdownOf(result);
       expect(bd.periods.length).toBeGreaterThanOrEqual(2);
     });
+
+    it("park 22:00 for 6 hours (22:00→04:00) → splits across two midnights with correct cost", () => {
+      const result = calculateParkingCost(makeInput(uraRate(), FRIDAY_22PM, 360));
+      const bd = breakdownOf(result);
+      expect(bd.periods.length).toBeGreaterThanOrEqual(2);
+      expect(bd.totalCost).toBe(30.00);
+    });
   });
 
   describe("G. Free parking rules", () => {
