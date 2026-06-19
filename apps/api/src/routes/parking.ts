@@ -1,7 +1,8 @@
 import type { FastifyInstance } from "fastify";
-import { searchQuerySchema } from "../validation/parking-schemas.js";
-import type { SearchQueryInput } from "../validation/parking-schemas.js";
+import { searchQuerySchema, carparkIdParamSchema, carparkDetailQuerySchema } from "../validation/parking-schemas.js";
+import type { SearchQueryInput, CarparkIdParam, CarparkDetailQueryInput } from "../validation/parking-schemas.js";
 import { searchCarparks } from "../services/search.js";
+import { getCarparkDetail } from "../services/carpark-detail.js";
 import { calculateParkingCost } from "../services/rate-calculator.js";
 import { db } from "../db/index.js";
 
@@ -30,6 +31,36 @@ export async function parkingRoutes(app: FastifyInstance) {
       page: params.page,
       limit: params.limit,
     }, calculateParkingCost);
+
+    return { data: result };
+  });
+
+  app.get<{ Params: CarparkIdParam; Querystring: CarparkDetailQueryInput }>("/carparks/:id", async (request, reply) => {
+    const parsed = carparkIdParamSchema.safeParse(request.params);
+    if (!parsed.success) {
+      return reply.status(400).send({
+        error: {
+          code: "VALIDATION_ERROR",
+          message: "Invalid carpark ID format",
+          details: parsed.error.issues,
+        },
+      });
+    }
+
+    const { id } = parsed.data;
+    const startTime = request.query.arrive_at;
+    const duration = request.query.duration;
+
+    const result = await getCarparkDetail(db, id, calculateParkingCost, startTime, duration);
+
+    if (!result) {
+      return reply.status(404).send({
+        error: {
+          code: "NOT_FOUND",
+          message: `Carpark with ID ${id} not found`,
+        },
+      });
+    }
 
     return { data: result };
   });
