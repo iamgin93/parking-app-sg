@@ -182,8 +182,6 @@ export type PaymentMethod = "cashcard" | "nets" | "credit_card" | "coupon";
 
 export type SortBy = "cost" | "distance" | "walking_time";
 
-// ─── Rate Calculator ──────────────────────────────────────────────
-
 export interface RateCalculatorInput {
   rateCard: RateCard;
   startTime: string;
