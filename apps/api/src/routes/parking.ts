@@ -1,8 +1,9 @@
 import type { FastifyInstance } from "fastify";
-import { searchQuerySchema, carparkIdParamSchema, carparkDetailQuerySchema } from "../validation/parking-schemas.js";
-import type { SearchQueryInput, CarparkIdParam, CarparkDetailQueryInput } from "../validation/parking-schemas.js";
+import { searchQuerySchema, carparkIdParamSchema, carparkDetailQuerySchema, compareQuerySchema } from "../validation/parking-schemas.js";
+import type { SearchQueryInput, CarparkIdParam, CarparkDetailQueryInput, CompareQueryInput } from "../validation/parking-schemas.js";
 import { searchCarparks } from "../services/search.js";
 import { getCarparkDetail } from "../services/carpark-detail.js";
+import { compareCarparks } from "../services/comparison.js";
 import { calculateParkingCost } from "../services/rate-calculator.js";
 import { db } from "../db/index.js";
 
@@ -61,6 +62,35 @@ export async function parkingRoutes(app: FastifyInstance) {
         },
       });
     }
+
+    return { data: result };
+  });
+
+  app.get<{ Querystring: CompareQueryInput }>("/compare", async (request, reply) => {
+    const parsed = compareQuerySchema.safeParse(request.query);
+    if (!parsed.success) {
+      return reply.status(400).send({
+        error: {
+          code: "VALIDATION_ERROR",
+          message: parsed.error.issues.map((i) => i.message).join(", "),
+          details: parsed.error.issues,
+        },
+      });
+    }
+
+    const params = parsed.data;
+    const destination = params.dest_lat != null && params.dest_lng != null
+      ? { lat: params.dest_lat, lng: params.dest_lng }
+      : undefined;
+
+    const result = await compareCarparks(
+      db,
+      params.ids,
+      params.duration,
+      calculateParkingCost,
+      params.arrive_at,
+      destination
+    );
 
     return { data: result };
   });
