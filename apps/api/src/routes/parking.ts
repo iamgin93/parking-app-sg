@@ -21,6 +21,16 @@ export async function parkingRoutes(app: FastifyInstance) {
     }
 
     const params = parsed.data;
+    const cacheKey = `search:${Math.round(params.lat * 1000)}:${Math.round(params.lng * 1000)}:${params.duration}:${params.filters?.join(",") ?? "all"}:${params.sort}:${params.page}:${params.limit}`;
+
+    const cached = await app.cache.get(cacheKey);
+    if (cached) {
+      reply.header("X-Cache", "HIT");
+      const parsedCache = JSON.parse(cached);
+      parsedCache.data.meta = { ...parsedCache.data.meta, cached: true };
+      return parsedCache;
+    }
+
     const result = await searchCarparks(db, {
       lat: params.lat,
       lng: params.lng,
@@ -33,7 +43,10 @@ export async function parkingRoutes(app: FastifyInstance) {
       limit: params.limit,
     }, calculateParkingCost);
 
-    return { data: result };
+    const response = { data: result, meta: { cached: false } };
+    await app.cache.set(cacheKey, JSON.stringify(response), 300);
+    reply.header("X-Cache", "MISS");
+    return response;
   });
 
   app.get<{ Params: CarparkIdParam; Querystring: CarparkDetailQueryInput }>("/carparks/:id", async (request, reply) => {
@@ -49,9 +62,18 @@ export async function parkingRoutes(app: FastifyInstance) {
     }
 
     const { id } = parsed.data;
+    const cacheKey = `carpark:${id}`;
+
+    const cached = await app.cache.get(cacheKey);
+    if (cached) {
+      reply.header("X-Cache", "HIT");
+      const parsedCache = JSON.parse(cached);
+      parsedCache.meta = { ...parsedCache.meta, cached: true };
+      return parsedCache;
+    }
+
     const startTime = request.query.arrive_at;
     const duration = request.query.duration;
-
     const result = await getCarparkDetail(db, id, calculateParkingCost, startTime, duration);
 
     if (!result) {
@@ -63,7 +85,10 @@ export async function parkingRoutes(app: FastifyInstance) {
       });
     }
 
-    return { data: result };
+    const response = { data: result, meta: { cached: false } };
+    await app.cache.set(cacheKey, JSON.stringify(response), 3600);
+    reply.header("X-Cache", "MISS");
+    return response;
   });
 
   app.get<{ Querystring: CompareQueryInput }>("/compare", async (request, reply) => {
@@ -79,6 +104,16 @@ export async function parkingRoutes(app: FastifyInstance) {
     }
 
     const params = parsed.data;
+    const cacheKey = `compare:${params.ids.join(",")}:${params.duration}:${params.arrive_at ?? "now"}`;
+
+    const cached = await app.cache.get(cacheKey);
+    if (cached) {
+      reply.header("X-Cache", "HIT");
+      const parsedCache = JSON.parse(cached);
+      parsedCache.meta = { ...parsedCache.meta, cached: true };
+      return parsedCache;
+    }
+
     const destination = params.dest_lat != null && params.dest_lng != null
       ? { lat: params.dest_lat, lng: params.dest_lng }
       : undefined;
@@ -92,6 +127,9 @@ export async function parkingRoutes(app: FastifyInstance) {
       destination
     );
 
-    return { data: result };
+    const response = { data: result, meta: { cached: false } };
+    await app.cache.set(cacheKey, JSON.stringify(response), 300);
+    reply.header("X-Cache", "MISS");
+    return response;
   });
 }
