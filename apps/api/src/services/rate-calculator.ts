@@ -11,10 +11,7 @@ import {
   SpendRebate,
   VehicleType,
 } from "@parksmart/shared";
-
-function isPublicHoliday(date: string): boolean {
-  return false;
-}
+import { isPublicHoliday } from "./holidays.js";
 
 function getDayType(startTime: string): "weekday" | "weekend" {
   const day = new Date(startTime).getDay();
