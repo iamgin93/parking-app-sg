@@ -108,7 +108,7 @@ export async function seed(): Promise<void> {
           ${entry.address}, ${entry.postalCode},
           ST_MakePoint(${entry.lng}, ${entry.lat})::geography,
           ${entry.totalLots}, ${entry.sheltered}, ${entry.hasEvCharger}, ${entry.hasMotorcycle},
-          ${entry.hasDisabled}, ${entry.hasBicycle}, ${entry.paymentMethods},
+          ${entry.hasDisabled}, ${entry.hasBicycle}, ARRAY[${sql.join(entry.paymentMethods.map(m => sql`${m}`), sql`, `)}]::text[],
           ${entry.confidence}, ${entry.lastVerified}, true
         )
         ON CONFLICT (external_id) DO UPDATE SET

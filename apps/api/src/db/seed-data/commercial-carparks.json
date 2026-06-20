@@ -1,0 +1,1581 @@
+[
+  {
+    "externalId": "COMM-MALL-001",
+    "name": "Raffles City Shopping Centre",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "252 North Bridge Road, Singapore",
+    "postalCode": "179103",
+    "lat": 1.2852,
+    "lng": 103.8522,
+    "totalLots": 450,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.65
+  },
+  {
+    "externalId": "COMM-MALL-002",
+    "name": "Bugis Junction",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "200 Victoria Street, Singapore",
+    "postalCode": "188021",
+    "lat": 1.2812,
+    "lng": 103.8538,
+    "totalLots": 380,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.58
+  },
+  {
+    "externalId": "COMM-MALL-003",
+    "name": "Marina Square",
+    "operator": "Marina Square Pte Ltd",
+    "operatorType": "mall",
+    "address": "6 Raffles Boulevard, Singapore",
+    "postalCode": "039594",
+    "lat": 1.2848,
+    "lng": 103.8582,
+    "totalLots": 520,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.50
+  },
+  {
+    "externalId": "COMM-MALL-004",
+    "name": "Suntec City Mall",
+    "operator": "Suntec City Pte Ltd",
+    "operatorType": "mall",
+    "address": "3 Temasek Boulevard, Singapore",
+    "postalCode": "038983",
+    "lat": 1.2855,
+    "lng": 103.8588,
+    "totalLots": 600,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "COMM-MALL-005",
+    "name": "Capitol Piazza",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "13 Stamford Road, Singapore",
+    "postalCode": "178913",
+    "lat": 1.2858,
+    "lng": 103.8512,
+    "totalLots": 160,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.72
+  },
+  {
+    "externalId": "COMM-MALL-006",
+    "name": "People's Park Centre",
+    "operator": "People's Park Centre Pte Ltd",
+    "operatorType": "mall",
+    "address": "101 Upper Cross Street, Singapore",
+    "postalCode": "058101",
+    "lat": 1.2835,
+    "lng": 103.8448,
+    "totalLots": 140,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.60
+  },
+  {
+    "externalId": "COMM-MALL-007",
+    "name": "Chinatown Point",
+    "operator": "Chinatown Point Pte Ltd",
+    "operatorType": "mall",
+    "address": "133 New Bridge Road, Singapore",
+    "postalCode": "059133",
+    "lat": 1.2828,
+    "lng": 103.8445,
+    "totalLots": 110,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "COMM-MALL-008",
+    "name": "Liang Court",
+    "operator": "Liang Court Pte Ltd",
+    "operatorType": "mall",
+    "address": "177 River Valley Road, Singapore",
+    "postalCode": "069177",
+    "lat": 1.2818,
+    "lng": 103.8452,
+    "totalLots": 95,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.48
+  },
+  {
+    "externalId": "COMM-MALL-009",
+    "name": "The Adelphi",
+    "operator": "The Adelphi Pte Ltd",
+    "operatorType": "mall",
+    "address": "1 Coleman Street, Singapore",
+    "postalCode": "179803",
+    "lat": 1.2845,
+    "lng": 103.8505,
+    "totalLots": 75,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.52
+  },
+  {
+    "externalId": "COMM-MALL-010",
+    "name": "Bugis+",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "201 Victoria Street, Singapore",
+    "postalCode": "188024",
+    "lat": 1.2815,
+    "lng": 103.8542,
+    "totalLots": 250,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "COMM-MALL-011",
+    "name": "ION Orchard",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "2 Orchard Turn, Singapore",
+    "postalCode": "238801",
+    "lat": 1.2885,
+    "lng": 103.8602,
+    "totalLots": 350,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 3.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 6.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 4.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:00", "flatRate": 12.00, "until": "18:00" },
+      "dailyCap": 28,
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.70
+  },
+  {
+    "externalId": "COMM-MALL-012",
+    "name": "Ngee Ann City",
+    "operator": "Ngee Ann City Pte Ltd",
+    "operatorType": "mall",
+    "address": "290 Orchard Road, Singapore",
+    "postalCode": "238859",
+    "lat": 1.2892,
+    "lng": 103.8612,
+    "totalLots": 280,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 3.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 6.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 4.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:00", "flatRate": 12.00, "until": "18:00" },
+      "dailyCap": 28,
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.68
+  },
+  {
+    "externalId": "COMM-MALL-013",
+    "name": "Plaza Singapura",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "68 Orchard Road, Singapore",
+    "postalCode": "238835",
+    "lat": 1.2878,
+    "lng": 103.8555,
+    "totalLots": 320,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 3.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 6.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 4.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:00", "flatRate": 12.00, "until": "18:00" },
+      "dailyCap": 28,
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.60
+  },
+  {
+    "externalId": "COMM-MALL-014",
+    "name": "The Cathay",
+    "operator": "The Cathay Pte Ltd",
+    "operatorType": "mall",
+    "address": "2 Handy Road, Singapore",
+    "postalCode": "229233",
+    "lat": 1.2872,
+    "lng": 103.8545,
+    "totalLots": 85,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 3.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 6.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 4.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:00", "flatRate": 12.00, "until": "18:00" },
+      "dailyCap": 28,
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.45
+  },
+  {
+    "externalId": "COMM-MALL-015",
+    "name": "Funan Mall",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "109 North Bridge Road, Singapore",
+    "postalCode": "179109",
+    "lat": 1.2862,
+    "lng": 103.8518,
+    "totalLots": 200,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 3.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 6.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 4.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:00", "flatRate": 12.00, "until": "18:00" },
+      "dailyCap": 28,
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "COMM-MALL-016",
+    "name": "Marina Bay Sands Shoppes",
+    "operator": "Marina Bay Sands Pte Ltd",
+    "operatorType": "mall",
+    "address": "2 Bayfront Avenue, Singapore",
+    "postalCode": "018956",
+    "lat": 1.2832,
+    "lng": 103.8598,
+    "totalLots": 500,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 3.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 6.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 4.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:00", "flatRate": 12.00, "until": "18:00" },
+      "dailyCap": 28,
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.62
+  },
+  {
+    "externalId": "COMM-MALL-017",
+    "name": "One Raffles Place Shopping",
+    "operator": "One Raffles Place Pte Ltd",
+    "operatorType": "mall",
+    "address": "1 Raffles Place, Singapore",
+    "postalCode": "048623",
+    "lat": 1.2845,
+    "lng": 103.8518,
+    "totalLots": 180,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.75
+  },
+  {
+    "externalId": "COMM-MALL-018",
+    "name": "City Square Mall",
+    "operator": "City Square Mall Pte Ltd",
+    "operatorType": "mall",
+    "address": "180 Kitchener Road, Singapore",
+    "postalCode": "208539",
+    "lat": 1.2895,
+    "lng": 103.8535,
+    "totalLots": 220,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.42
+  },
+  {
+    "externalId": "COMM-MALL-019",
+    "name": "Clarke Quay Central",
+    "operator": "CapitaLand",
+    "operatorType": "mall",
+    "address": "6 Eu Tong Sen Street, Singapore",
+    "postalCode": "059806",
+    "lat": 1.2802,
+    "lng": 103.8468,
+    "totalLots": 90,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 2.50 }
+      ],
+      "dailyCap": 15,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.50
+  },
+  {
+    "externalId": "COMM-MALL-020",
+    "name": "Duo Galleria",
+    "operator": "Duo Pte Ltd",
+    "operatorType": "mall",
+    "address": "3 Fraser Street, Singapore",
+    "postalCode": "189352",
+    "lat": 1.2828,
+    "lng": 103.8562,
+    "totalLots": 165,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "mall",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "perHour": 2.00 },
+        { "start": "07:00", "end": "17:00", "perHour": 4.00 },
+        { "start": "17:00", "end": "00:00", "perHour": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "09:00", "flatRate": 10.00, "until": "17:00" },
+      "dailyCap": 20,
+      "gracePeriodMinutes": 15
+    },
+    "initialOccupancyPct": 0.48
+  },
+  {
+    "externalId": "COMM-OFF-001",
+    "name": "One Raffles Place Tower 1",
+    "operator": "One Raffles Place Pte Ltd",
+    "operatorType": "office",
+    "address": "1 Raffles Place, Singapore",
+    "postalCode": "048623",
+    "lat": 1.2848,
+    "lng": 103.8522,
+    "totalLots": 300,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.88
+  },
+  {
+    "externalId": "COMM-OFF-002",
+    "name": "Marina Bay Financial Centre Tower 1",
+    "operator": "MBFC Pte Ltd",
+    "operatorType": "office",
+    "address": "8 Marina Boulevard, Singapore",
+    "postalCode": "018981",
+    "lat": 1.2838,
+    "lng": 103.8592,
+    "totalLots": 350,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.92
+  },
+  {
+    "externalId": "COMM-OFF-003",
+    "name": "Asia Square Tower 1",
+    "operator": "Asia Square Pte Ltd",
+    "operatorType": "office",
+    "address": "8 Marina View, Singapore",
+    "postalCode": "018960",
+    "lat": 1.2835,
+    "lng": 103.8585,
+    "totalLots": 280,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.85
+  },
+  {
+    "externalId": "COMM-OFF-004",
+    "name": "Republic Plaza",
+    "operator": "Republic Plaza Pte Ltd",
+    "operatorType": "office",
+    "address": "9 Raffles Place, Singapore",
+    "postalCode": "048619",
+    "lat": 1.2842,
+    "lng": 103.8518,
+    "totalLots": 200,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.90
+  },
+  {
+    "externalId": "COMM-OFF-005",
+    "name": "OUE Bayfront",
+    "operator": "OUE Ltd",
+    "operatorType": "office",
+    "address": "50 Collyer Quay, Singapore",
+    "postalCode": "049321",
+    "lat": 1.2845,
+    "lng": 103.8538,
+    "totalLots": 160,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.82
+  },
+  {
+    "externalId": "COMM-OFF-006",
+    "name": "The Sail @ Marina Bay",
+    "operator": "The Sail Pte Ltd",
+    "operatorType": "office",
+    "address": "2 Marina Boulevard, Singapore",
+    "postalCode": "018982",
+    "lat": 1.2842,
+    "lng": 103.8578,
+    "totalLots": 220,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.75
+  },
+  {
+    "externalId": "COMM-OFF-007",
+    "name": "One George Street",
+    "operator": "One George Street Pte Ltd",
+    "operatorType": "office",
+    "address": "1 George Street, Singapore",
+    "postalCode": "049215",
+    "lat": 1.2835,
+    "lng": 103.8495,
+    "totalLots": 180,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.85
+  },
+  {
+    "externalId": "COMM-OFF-008",
+    "name": "Pan Pacific Suites Office",
+    "operator": "Pan Pacific Hotels Group",
+    "operatorType": "office",
+    "address": "7 Raffles Boulevard, Singapore",
+    "postalCode": "039595",
+    "lat": 1.2855,
+    "lng": 103.8575,
+    "totalLots": 150,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.78
+  },
+  {
+    "externalId": "COMM-OFF-009",
+    "name": "Guoco Tower",
+    "operator": "GuocoLand",
+    "operatorType": "office",
+    "address": "1 Tanjong Pagar Road, Singapore",
+    "postalCode": "088001",
+    "lat": 1.2762,
+    "lng": 103.8485,
+    "totalLots": 250,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.88
+  },
+  {
+    "externalId": "COMM-OFF-010",
+    "name": "International Plaza",
+    "operator": "International Plaza Pte Ltd",
+    "operatorType": "office",
+    "address": "10 Anson Road, Singapore",
+    "postalCode": "079910",
+    "lat": 1.2772,
+    "lng": 103.8492,
+    "totalLots": 130,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.82
+  },
+  {
+    "externalId": "COMM-OFF-011",
+    "name": "Robinson 77",
+    "operator": "Robinson 77 Pte Ltd",
+    "operatorType": "office",
+    "address": "77 Robinson Road, Singapore",
+    "postalCode": "068877",
+    "lat": 1.2778,
+    "lng": 103.8488,
+    "totalLots": 110,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.78
+  },
+  {
+    "externalId": "COMM-OFF-012",
+    "name": "SGX Centre",
+    "operator": "SGX Pte Ltd",
+    "operatorType": "office",
+    "address": "2 Shenton Way, Singapore",
+    "postalCode": "079115",
+    "lat": 1.2765,
+    "lng": 103.8478,
+    "totalLots": 170,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.80
+  },
+  {
+    "externalId": "COMM-OFF-013",
+    "name": "Ocean Financial Centre",
+    "operator": "Ocean Financial Pte Ltd",
+    "operatorType": "office",
+    "address": "10 Collyer Quay, Singapore",
+    "postalCode": "049280",
+    "lat": 1.2842,
+    "lng": 103.8525,
+    "totalLots": 190,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets", "cashcard"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.88
+  },
+  {
+    "externalId": "COMM-OFF-014",
+    "name": "20 Anson Street",
+    "operator": "Mapletree",
+    "operatorType": "office",
+    "address": "20 Anson Road, Singapore",
+    "postalCode": "079920",
+    "lat": 1.2775,
+    "lng": 103.8495,
+    "totalLots": 140,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.75
+  },
+  {
+    "externalId": "COMM-OFF-015",
+    "name": "Singapore Land Tower",
+    "operator": "Singapore Land Pte Ltd",
+    "operatorType": "office",
+    "address": "50 Raffles Place, Singapore",
+    "postalCode": "048655",
+    "lat": 1.2838,
+    "lng": 103.8505,
+    "totalLots": 160,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "office",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 2.00 },
+        { "start": "07:00", "end": "18:00", "per30Min": 4.00 },
+        { "start": "18:00", "end": "00:00", "per30Min": 2.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "perHour": 3.00 }
+      ],
+      "earlyBird": { "enterBefore": "08:30", "flatRate": 8.00, "until": "17:30" },
+      "gracePeriodMinutes": 10
+    },
+    "initialOccupancyPct": 0.85
+  },
+  {
+    "externalId": "COMM-PRIV-001",
+    "name": "Marina Bay Sands Hotel",
+    "operator": "Marina Bay Sands Pte Ltd",
+    "operatorType": "private",
+    "address": "10 Bayfront Avenue, Singapore",
+    "postalCode": "018956",
+    "lat": 1.2828,
+    "lng": 103.8595,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.60
+  },
+  {
+    "externalId": "COMM-PRIV-002",
+    "name": "Pan Pacific Singapore",
+    "operator": "Pan Pacific Hotels Group",
+    "operatorType": "private",
+    "address": "7 Raffles Boulevard, Singapore",
+    "postalCode": "039595",
+    "lat": 1.2858,
+    "lng": 103.8578,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "COMM-PRIV-003",
+    "name": "Mandarin Oriental Singapore",
+    "operator": "Mandarin Oriental",
+    "operatorType": "private",
+    "address": "5 Raffles Avenue, Singapore",
+    "postalCode": "039794",
+    "lat": 1.2842,
+    "lng": 103.8582,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.50
+  },
+  {
+    "externalId": "COMM-PRIV-004",
+    "name": "The Fullerton Hotel",
+    "operator": "The Fullerton Hotel Pte Ltd",
+    "operatorType": "private",
+    "address": "1 Fullerton Road, Singapore",
+    "postalCode": "049213",
+    "lat": 1.2852,
+    "lng": 103.8542,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.45
+  },
+  {
+    "externalId": "COMM-PRIV-005",
+    "name": "Grand Park City Hall",
+    "operator": "Grand Park Hotels",
+    "operatorType": "private",
+    "address": "10 Coleman Street, Singapore",
+    "postalCode": "179809",
+    "lat": 1.2848,
+    "lng": 103.8508,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.40
+  },
+  {
+    "externalId": "COMM-PRIV-006",
+    "name": "Carlton Hotel Singapore",
+    "operator": "Carlton Hotel Pte Ltd",
+    "operatorType": "private",
+    "address": "76 Bras Basah Road, Singapore",
+    "postalCode": "189558",
+    "lat": 1.2868,
+    "lng": 103.8518,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.35
+  },
+  {
+    "externalId": "COMM-PRIV-007",
+    "name": "Hotel Miramar Singapore",
+    "operator": "Miramar Hotels",
+    "operatorType": "private",
+    "address": "40 Havelock Road, Singapore",
+    "postalCode": "169816",
+    "lat": 1.2785,
+    "lng": 103.8458,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.32
+  },
+  {
+    "externalId": "COMM-PRIV-008",
+    "name": "Furama City Centre Hotel",
+    "operator": "Furama Hotels",
+    "operatorType": "private",
+    "address": "60 Eu Tong Sen Street, Singapore",
+    "postalCode": "059809",
+    "lat": 1.2808,
+    "lng": 103.8462,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.28
+  },
+  {
+    "externalId": "COMM-PRIV-009",
+    "name": "Amara Hotel Singapore",
+    "operator": "Amara Hotels",
+    "operatorType": "private",
+    "address": "165 Tanjong Pagar Road, Singapore",
+    "postalCode": "088527",
+    "lat": 1.2758,
+    "lng": 103.8465,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.38
+  },
+  {
+    "externalId": "COMM-PRIV-010",
+    "name": "M Hotel Singapore",
+    "operator": "M Hotel Pte Ltd",
+    "operatorType": "private",
+    "address": "81 Anson Road, Singapore",
+    "postalCode": "079908",
+    "lat": 1.2772,
+    "lng": 103.8485,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.42
+  },
+  {
+    "externalId": "COMM-PRIV-011",
+    "name": "Oasia Hotel Downtown",
+    "operator": "Oasia Hotels",
+    "operatorType": "private",
+    "address": "100 Peck Seah Street, Singapore",
+    "postalCode": "079312",
+    "lat": 1.2765,
+    "lng": 103.8458,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.35
+  },
+  {
+    "externalId": "COMM-PRIV-012",
+    "name": "Concorde Hotel Singapore",
+    "operator": "Concorde Hotels",
+    "operatorType": "private",
+    "address": "100 Orchard Road, Singapore",
+    "postalCode": "238840",
+    "lat": 1.2882,
+    "lng": 103.8562,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.30
+  },
+  {
+    "externalId": "COMM-PRIV-013",
+    "name": "Jen Hotel Singapore Orchardgateway",
+    "operator": "Shangri-La Hotels",
+    "operatorType": "private",
+    "address": "277 Orchard Road, Singapore",
+    "postalCode": "238831",
+    "lat": 1.2892,
+    "lng": 103.8582,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.32
+  },
+  {
+    "externalId": "COMM-PRIV-014",
+    "name": "York Hotel Singapore",
+    "operator": "York Hotel Pte Ltd",
+    "operatorType": "private",
+    "address": "21 Mount Elizabeth, Singapore",
+    "postalCode": "228516",
+    "lat": 1.2895,
+    "lng": 103.8618,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.25
+  },
+  {
+    "externalId": "COMM-PRIV-015",
+    "name": "Royal Hotel at Queen",
+    "operator": "Royal Hotels",
+    "operatorType": "private",
+    "address": "12 Queen Street, Singapore",
+    "postalCode": "188553",
+    "lat": 1.2852,
+    "lng": 103.8498,
+    "totalLots": null,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["credit_card", "nets"],
+    "confidence": 0.7,
+    "source": "onemotoring",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "private",
+      "perEntryFlatRate": 8.00,
+      "dailyCap": 24
+    },
+    "initialOccupancyPct": 0.28
+  }
+]

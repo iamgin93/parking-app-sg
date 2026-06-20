@@ -1,0 +1,1004 @@
+[
+  {
+    "externalId": "HDB-CBD-001",
+    "name": "HDB Carpark Blk 5 Upper Cross St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 5 Upper Cross Street, Singapore",
+    "postalCode": "051331",
+    "lat": 1.2835,
+    "lng": 103.8445,
+    "totalLots": 120,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.65
+  },
+  {
+    "externalId": "HDB-CBD-002",
+    "name": "HDB Carpark Blk 1 Telok Ayer St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 1 Telok Ayer Street, Singapore",
+    "postalCode": "048632",
+    "lat": 1.2841,
+    "lng": 103.8468,
+    "totalLots": 85,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.70
+  },
+  {
+    "externalId": "HDB-CBD-003",
+    "name": "HDB Carpark People's Park Complex",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "People's Park Complex, Park Street, Singapore",
+    "postalCode": "059108",
+    "lat": 1.2832,
+    "lng": 103.8442,
+    "totalLots": 200,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "HDB-CBD-004",
+    "name": "HDB Carpark Blk 331 Chinatown",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 331 New Bridge Road, Singapore",
+    "postalCode": "088757",
+    "lat": 1.2825,
+    "lng": 103.8438,
+    "totalLots": 96,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.72
+  },
+  {
+    "externalId": "HDB-CBD-005",
+    "name": "HDB Carpark Blk 7 Tanjong Pagar Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 7 Tanjong Pagar Road, Singapore",
+    "postalCode": "088465",
+    "lat": 1.2763,
+    "lng": 103.8475,
+    "totalLots": 110,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.60
+  },
+  {
+    "externalId": "HDB-CBD-006",
+    "name": "HDB Carpark Blk 2 Anson Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 2 Anson Road, Singapore",
+    "postalCode": "079959",
+    "lat": 1.2768,
+    "lng": 103.8489,
+    "totalLots": 75,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.75
+  },
+  {
+    "externalId": "HDB-CBD-007",
+    "name": "HDB Carpark Blk 9 Shenton Way",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 9 Shenton Way, Singapore",
+    "postalCode": "079115",
+    "lat": 1.2755,
+    "lng": 103.8472,
+    "totalLots": 68,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.80
+  },
+  {
+    "externalId": "HDB-CBD-008",
+    "name": "HDB Carpark Blk 1 Rochor Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 1 Rochor Road, Singapore",
+    "postalCode": "189603",
+    "lat": 1.2818,
+    "lng": 103.8538,
+    "totalLots": 90,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.58
+  },
+  {
+    "externalId": "HDB-CBD-009",
+    "name": "HDB Carpark Blk 640 Victoria St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 640 Victoria Street, Singapore",
+    "postalCode": "188658",
+    "lat": 1.2822,
+    "lng": 103.8542,
+    "totalLots": 145,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.62
+  },
+  {
+    "externalId": "HDB-CBD-010",
+    "name": "HDB Carpark Blk 645 Bugis",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 645 Bugis Street, Singapore",
+    "postalCode": "188680",
+    "lat": 1.2815,
+    "lng": 103.8535,
+    "totalLots": 80,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.20 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "HDB-CBD-011",
+    "name": "HDB Carpark Blk 10 Eu Tong Sen St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 10 Eu Tong Sen Street, Singapore",
+    "postalCode": "059809",
+    "lat": 1.2802,
+    "lng": 103.8455,
+    "totalLots": 132,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.50
+  },
+  {
+    "externalId": "HDB-CBD-012",
+    "name": "HDB Carpark Blk 2 Outram Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 2 Outram Road, Singapore",
+    "postalCode": "169041",
+    "lat": 1.2805,
+    "lng": 103.8448,
+    "totalLots": 55,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.45
+  },
+  {
+    "externalId": "HDB-CBD-013",
+    "name": "HDB Carpark Cantonment Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Cantonment Road Carpark, Singapore",
+    "postalCode": "089810",
+    "lat": 1.2748,
+    "lng": 103.8428,
+    "totalLots": 40,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.40
+  },
+  {
+    "externalId": "HDB-CBD-014",
+    "name": "HDB Carpark Blk 12 Kim Tian Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 12 Kim Tian Road, Singapore",
+    "postalCode": "160012",
+    "lat": 1.2745,
+    "lng": 103.8452,
+    "totalLots": 60,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.48
+  },
+  {
+    "externalId": "HDB-CBD-015",
+    "name": "HDB Carpark Blk 3 Kampong Bahru",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 3 Kampong Bahru Road, Singapore",
+    "postalCode": "169003",
+    "lat": 1.2772,
+    "lng": 103.8412,
+    "totalLots": 48,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.42
+  },
+  {
+    "externalId": "HDB-CBD-016",
+    "name": "HDB Carpark Blk 4 Spottiswoode Park Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 4 Spottiswoode Park Road, Singapore",
+    "postalCode": "088644",
+    "lat": 1.2755,
+    "lng": 103.8445,
+    "totalLots": 42,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.38
+  },
+  {
+    "externalId": "HDB-CBD-017",
+    "name": "HDB Carpark Blk 15 Queen St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 15 Queen Street, Singapore",
+    "postalCode": "188535",
+    "lat": 1.2852,
+    "lng": 103.8502,
+    "totalLots": 105,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.52
+  },
+  {
+    "externalId": "HDB-CBD-018",
+    "name": "HDB Carpark Blk 18 Bencoolen St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 18 Bencoolen Street, Singapore",
+    "postalCode": "189654",
+    "lat": 1.2865,
+    "lng": 103.8532,
+    "totalLots": 78,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.50 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.50 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.56
+  },
+  {
+    "externalId": "HDB-CBD-019",
+    "name": "HDB Carpark Blk 22 Albert St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 22 Albert Street, Singapore",
+    "postalCode": "189969",
+    "lat": 1.2872,
+    "lng": 103.8545,
+    "totalLots": 65,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.60
+  },
+  {
+    "externalId": "HDB-CBD-020",
+    "name": "HDB Carpark Blk 25 Waterloo St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 25 Waterloo Street, Singapore",
+    "postalCode": "189625",
+    "lat": 1.2868,
+    "lng": 103.8555,
+    "totalLots": 52,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.35
+  },
+  {
+    "externalId": "HDB-CBD-021",
+    "name": "HDB Carpark Blk 30 Prinsep St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 30 Prinsep Street, Singapore",
+    "postalCode": "188664",
+    "lat": 1.2875,
+    "lng": 103.8528,
+    "totalLots": 38,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.30
+  },
+  {
+    "externalId": "HDB-CBD-022",
+    "name": "HDB Carpark Blk 35 Selegie Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 35 Selegie Road, Singapore",
+    "postalCode": "188701",
+    "lat": 1.2882,
+    "lng": 103.8522,
+    "totalLots": 72,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.65
+  },
+  {
+    "externalId": "HDB-CBD-023",
+    "name": "HDB Carpark Blk 8 Jln Kukoh",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 8 Jalan Kukoh, Singapore",
+    "postalCode": "169008",
+    "lat": 1.2785,
+    "lng": 103.8425,
+    "totalLots": 45,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.38
+  },
+  {
+    "externalId": "HDB-CBD-024",
+    "name": "HDB Carpark Blk 11 Neil Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 11 Neil Road, Singapore",
+    "postalCode": "088806",
+    "lat": 1.2788,
+    "lng": 103.8438,
+    "totalLots": 58,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.42
+  },
+  {
+    "externalId": "HDB-CBD-025",
+    "name": "HDB Carpark Blk 16 Kay Poh Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 16 Kay Poh Road, Singapore",
+    "postalCode": "089816",
+    "lat": 1.2765,
+    "lng": 103.8435,
+    "totalLots": 35,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.28
+  },
+  {
+    "externalId": "HDB-CBD-026",
+    "name": "HDB Carpark Blk 28 Lavender St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 28 Lavender Street, Singapore",
+    "postalCode": "189628",
+    "lat": 1.2892,
+    "lng": 103.8542,
+    "totalLots": 88,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "HDB-CBD-027",
+    "name": "HDB Carpark Blk 33 Crawford St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 33 Crawford Street, Singapore",
+    "postalCode": "189633",
+    "lat": 1.2898,
+    "lng": 103.8558,
+    "totalLots": 62,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.48
+  },
+  {
+    "externalId": "HDB-CBD-028",
+    "name": "HDB Carpark Blk 40 North Bridge Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 40 North Bridge Road, Singapore",
+    "postalCode": "188640",
+    "lat": 1.2855,
+    "lng": 103.8515,
+    "totalLots": 150,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.58
+  },
+  {
+    "externalId": "HDB-CBD-029",
+    "name": "HDB Carpark Blk 45 South Bridge Rd",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 45 South Bridge Road, Singapore",
+    "postalCode": "058845",
+    "lat": 1.2828,
+    "lng": 103.8458,
+    "totalLots": 68,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.72
+  },
+  {
+    "externalId": "HDB-CBD-030",
+    "name": "HDB Carpark Blk 50 Pickering St",
+    "operator": "HDB",
+    "operatorType": "hdb",
+    "address": "Blk 50 Pickering Street, Singapore",
+    "postalCode": "058650",
+    "lat": 1.2838,
+    "lng": 103.8472,
+    "totalLots": 54,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "data.gov.sg",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "hdb",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.60 },
+        { "start": "07:00", "end": "10:30", "per30Min": 0.60 },
+        { "start": "10:30", "end": "14:30", "per30Min": 0.90 },
+        { "start": "14:30", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.60 }
+      ],
+      "freeParking": { "sunday": true, "publicHoliday": true }
+    },
+    "initialOccupancyPct": 0.62
+  }
+]

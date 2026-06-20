@@ -1,0 +1,662 @@
+[
+  {
+    "externalId": "URA-CBD-001",
+    "name": "URA Carpark Shenton Way",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Shenton Way Carpark, Singapore",
+    "postalCode": "079115",
+    "lat": 1.2752,
+    "lng": 103.8468,
+    "totalLots": 220,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.78
+  },
+  {
+    "externalId": "URA-CBD-002",
+    "name": "URA Carpark Robinson Rd",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Robinson Road Carpark, Singapore",
+    "postalCode": "068832",
+    "lat": 1.2768,
+    "lng": 103.8482,
+    "totalLots": 180,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.82
+  },
+  {
+    "externalId": "URA-CBD-003",
+    "name": "URA Carpark Marina Bay",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Marina Bay Carpark, Singapore",
+    "postalCode": "018956",
+    "lat": 1.2835,
+    "lng": 103.8592,
+    "totalLots": 350,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets", "credit_card"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.70
+  },
+  {
+    "externalId": "URA-CBD-004",
+    "name": "URA Carpark Anson Rd",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Anson Road Carpark, Singapore",
+    "postalCode": "079959",
+    "lat": 1.2772,
+    "lng": 103.8495,
+    "totalLots": 160,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.85
+  },
+  {
+    "externalId": "URA-CBD-005",
+    "name": "URA Carpark Cecil St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Cecil Street Carpark, Singapore",
+    "postalCode": "049702",
+    "lat": 1.2775,
+    "lng": 103.8475,
+    "totalLots": 140,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.75
+  },
+  {
+    "externalId": "URA-CBD-006",
+    "name": "URA Carpark Collyer Quay",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Collyer Quay Carpark, Singapore",
+    "postalCode": "049320",
+    "lat": 1.2842,
+    "lng": 103.8522,
+    "totalLots": 190,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets", "credit_card"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.68
+  },
+  {
+    "externalId": "URA-CBD-007",
+    "name": "URA Carpark Raffles Place",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Raffles Place Carpark, Singapore",
+    "postalCode": "048623",
+    "lat": 1.2845,
+    "lng": 103.8515,
+    "totalLots": 280,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets", "credit_card"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.88
+  },
+  {
+    "externalId": "URA-CBD-008",
+    "name": "URA Carpark Fullerton Rd",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Fullerton Road Carpark, Singapore",
+    "postalCode": "049213",
+    "lat": 1.2848,
+    "lng": 103.8532,
+    "totalLots": 120,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.72
+  },
+  {
+    "externalId": "URA-CBD-009",
+    "name": "URA Carpark Battery Rd",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Battery Road Carpark, Singapore",
+    "postalCode": "049900",
+    "lat": 1.2838,
+    "lng": 103.8508,
+    "totalLots": 95,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.90
+  },
+  {
+    "externalId": "URA-CBD-010",
+    "name": "URA Carpark Church St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Church Street Carpark, Singapore",
+    "postalCode": "049500",
+    "lat": 1.2832,
+    "lng": 103.8512,
+    "totalLots": 75,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 1.00 },
+        { "start": "07:00", "end": "17:00", "per30Min": 2.00 },
+        { "start": "17:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 1.00 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.82
+  },
+  {
+    "externalId": "URA-CBD-011",
+    "name": "URA Carpark Telok Ayer St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Telok Ayer Street Carpark, Singapore",
+    "postalCode": "048632",
+    "lat": 1.2825,
+    "lng": 103.8475,
+    "totalLots": 65,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.55
+  },
+  {
+    "externalId": "URA-CBD-012",
+    "name": "URA Carpark Phillip St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Phillip Street Carpark, Singapore",
+    "postalCode": "048655",
+    "lat": 1.2835,
+    "lng": 103.8488,
+    "totalLots": 88,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.70
+  },
+  {
+    "externalId": "URA-CBD-013",
+    "name": "URA Carpark Malabar St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Malabar Street Carpark, Singapore",
+    "postalCode": "048670",
+    "lat": 1.2828,
+    "lng": 103.8482,
+    "totalLots": 42,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.48
+  },
+  {
+    "externalId": "URA-CBD-014",
+    "name": "URA Carpark Cross St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Cross Street Carpark, Singapore",
+    "postalCode": "048424",
+    "lat": 1.2838,
+    "lng": 103.8455,
+    "totalLots": 110,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.65
+  },
+  {
+    "externalId": "URA-CBD-015",
+    "name": "URA Carpark Market St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Market Street Carpark, Singapore",
+    "postalCode": "048942",
+    "lat": 1.2842,
+    "lng": 103.8502,
+    "totalLots": 130,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.78
+  },
+  {
+    "externalId": "URA-CBD-016",
+    "name": "URA Carpark Chulia St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Chulia Street Carpark, Singapore",
+    "postalCode": "049513",
+    "lat": 1.2832,
+    "lng": 103.8505,
+    "totalLots": 80,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.62
+  },
+  {
+    "externalId": "URA-CBD-017",
+    "name": "URA Carpark Tanjong Pagar",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Tanjong Pagar Carpark, Singapore",
+    "postalCode": "088465",
+    "lat": 1.2758,
+    "lng": 103.8462,
+    "totalLots": 200,
+    "sheltered": true,
+    "hasEvCharger": true,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets", "credit_card"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.75
+  },
+  {
+    "externalId": "URA-CBD-018",
+    "name": "URA Carpark Prinsep St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Prinsep Street Carpark, Singapore",
+    "postalCode": "188664",
+    "lat": 1.2878,
+    "lng": 103.8525,
+    "totalLots": 55,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.42
+  },
+  {
+    "externalId": "URA-CBD-019",
+    "name": "URA Carpark North Bridge Rd",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "North Bridge Road Carpark, Singapore",
+    "postalCode": "188640",
+    "lat": 1.2862,
+    "lng": 103.8512,
+    "totalLots": 170,
+    "sheltered": true,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": true,
+    "hasBicycle": true,
+    "paymentMethods": ["cashcard", "nets"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.60
+  },
+  {
+    "externalId": "URA-CBD-020",
+    "name": "URA Carpark Finlayson St",
+    "operator": "URA",
+    "operatorType": "ura",
+    "address": "Finlayson Street Carpark, Singapore",
+    "postalCode": "089805",
+    "lat": 1.2755,
+    "lng": 103.8452,
+    "totalLots": 48,
+    "sheltered": false,
+    "hasEvCharger": false,
+    "hasMotorcycle": true,
+    "hasDisabled": false,
+    "hasBicycle": false,
+    "paymentMethods": ["cashcard"],
+    "confidence": 0.9,
+    "source": "ura-api",
+    "lastVerified": "2026-06-20",
+    "rates": {
+      "operatorType": "ura",
+      "weekday": [
+        { "start": "00:00", "end": "07:00", "per30Min": 0.75 },
+        { "start": "07:00", "end": "17:00", "per30Min": 1.50 },
+        { "start": "17:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "weekend": [
+        { "start": "00:00", "end": "00:00", "per30Min": 0.75 }
+      ],
+      "freeParking": { "sunday": true }
+    },
+    "initialOccupancyPct": 0.35
+  }
+]
