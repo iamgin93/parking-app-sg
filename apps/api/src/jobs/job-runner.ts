@@ -1,6 +1,7 @@
 import { Queue, Worker, Job, QueueEvents } from "bullmq";
 import type { FastifyInstance } from "fastify";
 import type { Redis } from "ioredis";
+import RedisConstructor from "ioredis";
 
 interface JobConfig {
   name: string;
@@ -23,10 +24,19 @@ export class JobRunner {
   private queues: Map<string, Queue> = new Map();
   private workers: Map<string, Worker> = new Map();
   private queueEvents: Map<string, QueueEvents> = new Map();
-  private redisConnection: Redis;
+  private redisUrl: string;
+  private statusRedis: Redis;
 
   constructor(private fastify: FastifyInstance) {
-    this.redisConnection = fastify.cache.client as Redis;
+    this.redisUrl = process.env.REDIS_URL || "redis://localhost:6379";
+    this.statusRedis = fastify.cache.client as Redis;
+  }
+
+  private createConnection(): Redis {
+    return new RedisConstructor(this.redisUrl, {
+      maxRetriesPerRequest: null,
+      enableReadyCheck: false,
+    });
   }
 
   public getQueue(name: string): Queue | undefined {
@@ -35,12 +45,11 @@ export class JobRunner {
 
   public async registerJob(config: JobConfig): Promise<void> {
     const { name, handler, options } = config;
-    const connection = this.redisConnection.duplicate() as Redis;
 
-    const queue = new Queue(name, { connection });
+    const queue = new Queue(name, { connection: this.createConnection() });
     this.queues.set(name, queue);
 
-    const queueEvents = new QueueEvents(name, { connection });
+    const queueEvents = new QueueEvents(name, { connection: this.createConnection() });
     this.queueEvents.set(name, queueEvents);
 
     const worker = new Worker(
@@ -60,7 +69,7 @@ export class JobRunner {
             details: result,
           }, "Job completed");
 
-          await this.redisConnection.set(`ps:job:${name}:consecutiveFailures`, "0");
+          await this.statusRedis.set(`ps:job:${name}:consecutiveFailures`, "0");
           return result;
         } catch (error: any) {
           const latencyMs = Date.now() - startTime;
@@ -72,13 +81,13 @@ export class JobRunner {
             error: error?.message,
           }, "Job failed");
 
-          const current = parseInt(await this.redisConnection.get(`ps:job:${name}:consecutiveFailures`) || "0", 10);
-          await this.redisConnection.set(`ps:job:${name}:consecutiveFailures`, String(current + 1));
+          const current = parseInt(await this.statusRedis.get(`ps:job:${name}:consecutiveFailures`) || "0", 10);
+          await this.statusRedis.set(`ps:job:${name}:consecutiveFailures`, String(current + 1));
           throw error;
         }
       },
       {
-        connection,
+        connection: this.createConnection(),
         ...(options?.attempts != null && { attempts: options.attempts }),
         ...(options?.backoff != null && { backoff: options.backoff }),
       }
@@ -119,7 +128,7 @@ export class JobRunner {
     const nextRun = repeatableJobs[0]?.next ?? null;
 
     const consecutiveFailures = parseInt(
-      await this.redisConnection.get(`ps:job:${jobName}:consecutiveFailures`) || "0",
+      await this.statusRedis.get(`ps:job:${jobName}:consecutiveFailures`) || "0",
       10
     );
 
