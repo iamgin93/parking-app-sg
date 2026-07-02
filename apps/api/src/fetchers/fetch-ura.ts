@@ -88,6 +88,27 @@ export function parseUraApiResponse(apiData: UraApiResponse): SeedCarparkEntry[]
   return dedupeEntries(entries);
 }
 
+export async function fetchUraData(): Promise<SeedCarparkEntry[]> {
+  const accessKey = process.env.URA_API_ACCESS_KEY;
+  if (!accessKey) {
+    console.warn("URA_API_ACCESS_KEY not set — skipping URA data fetch");
+    return [];
+  }
+
+  try {
+    const url = `${URA_API_BASE}/invoke/v1/listings/carpark/list?accessKey=${encodeURIComponent(accessKey)}`;
+    const response = await fetch(url);
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+    }
+    const data: UraApiResponse = await response.json() as UraApiResponse;
+    return parseUraApiResponse(data);
+  } catch (err) {
+    console.error("Failed to fetch URA carpark data:", err);
+    return [];
+  }
+}
+
 export async function fetchURA(): Promise<void> {
   const accessKey = process.env.URA_API_ACCESS_KEY;
   if (!accessKey) {
@@ -98,24 +119,12 @@ export async function fetchURA(): Promise<void> {
 
   console.log("Fetching URA carpark data from URA Data Service API...");
 
-  try {
-    const url = `${URA_API_BASE}/invoke/v1/listings/carpark/list?accessKey=${encodeURIComponent(accessKey)}`;
-    const response = await fetch(url);
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-    }
-    const data: UraApiResponse = await response.json() as UraApiResponse;
+  const entries = await fetchUraData();
+  console.log(`Parsed ${entries.length} URA carparks within CBD area`);
 
-    const entries = parseUraApiResponse(data);
-    console.log(`Parsed ${entries.length} URA carparks within CBD area`);
-
-    const outputPath = path.join(import.meta.dirname, "../db/seed-data/ura-carparks.json");
-    fs.writeFileSync(outputPath, JSON.stringify(entries, null, 2));
-    console.log(`Written to ${outputPath}`);
-  } catch (err) {
-    console.error("Failed to fetch URA carpark data:", err);
-    console.log("Check your URA_API_ACCESS_KEY and try again");
-  }
+  const outputPath = path.join(import.meta.dirname, "../db/seed-data/ura-carparks.json");
+  fs.writeFileSync(outputPath, JSON.stringify(entries, null, 2));
+  console.log(`Written to ${outputPath}`);
 }
 
 if (process.argv[1]?.includes("fetch-ura")) {

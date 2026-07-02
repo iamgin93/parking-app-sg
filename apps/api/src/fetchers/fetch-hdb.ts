@@ -106,9 +106,7 @@ export function parseHdbCsv(csvContent: string, defaultZone: string = "area1"): 
   return dedupeEntries(entries);
 }
 
-export async function fetchHDB(): Promise<void> {
-  console.log("Fetching HDB carpark data from Data.gov.sg...");
-
+export async function fetchHdbData(): Promise<SeedCarparkEntry[]> {
   let csvContent: string;
 
   try {
@@ -119,11 +117,16 @@ export async function fetchHDB(): Promise<void> {
     csvContent = await response.text();
   } catch (err) {
     console.error("Failed to fetch HDB CSV from Data.gov.sg:", err);
-    console.log("Using fallback: you may need to manually download the CSV from https://data.gov.sg and place it in seed-data/");
-    return;
+    return [];
   }
 
-  const entries = parseHdbCsv(csvContent, "area1");
+  return parseHdbCsv(csvContent, "area1");
+}
+
+export async function fetchHDB(): Promise<void> {
+  console.log("Fetching HDB carpark data from Data.gov.sg...");
+
+  const entries = await fetchHdbData();
   console.log(`Parsed ${entries.length} HDB carparks within CBD area`);
 
   const outputPath = path.join(import.meta.dirname, "../db/seed-data/hdb-carparks.json");

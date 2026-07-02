@@ -116,9 +116,7 @@ export function parseCommercialHtml(htmlContent: string): SeedCarparkEntry[] {
   return dedupeEntries(entries);
 }
 
-export async function fetchCommercial(): Promise<void> {
-  console.log("Fetching commercial carpark data from OneMotoring...");
-
+export async function fetchCommercialData(): Promise<SeedCarparkEntry[]> {
   let htmlContent: string;
 
   try {
@@ -129,12 +127,10 @@ export async function fetchCommercial(): Promise<void> {
     htmlContent = await response.text();
   } catch (err) {
     console.error("Failed to fetch OneMotoring page:", err);
-    console.log("Using fallback: you may need to manually save the HTML page to seed-data/");
-    return;
+    return [];
   }
 
   const entries = parseCommercialHtml(htmlContent);
-  console.log(`Parsed ${entries.length} commercial carparks within CBD area`);
 
   for (const entry of entries) {
     if (entry.lat === 0 || entry.lng === 0) {
@@ -146,7 +142,13 @@ export async function fetchCommercial(): Promise<void> {
     }
   }
 
-  const finalEntries = entries.filter(e => filterCBD({ lat: e.lat, lng: e.lng }));
+  return entries.filter(e => filterCBD({ lat: e.lat, lng: e.lng }));
+}
+
+export async function fetchCommercial(): Promise<void> {
+  console.log("Fetching commercial carpark data from OneMotoring...");
+
+  const finalEntries = await fetchCommercialData();
   console.log(`After geocoding and CBD filter: ${finalEntries.length} commercial carparks`);
 
   const outputPath = path.join(import.meta.dirname, "../db/seed-data/commercial-carparks.json");
