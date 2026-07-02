@@ -1,11 +1,32 @@
 import type { FastifyInstance } from "fastify";
 
-/**
- * Health check routes — used by Docker, Kubernetes, and monitoring
- * to verify the server is alive and responding.
- */
 export async function healthRoutes(app: FastifyInstance) {
   app.get("/health", async () => {
-    return { status: "ok", timestamp: new Date().toISOString() };
+    const healthResponse: Record<string, unknown> = {
+      status: "ok",
+      timestamp: new Date().toISOString(),
+    };
+
+    if (app.jobs) {
+      const jobNames = ["availability-poller", "rate-sync"];
+      const jobStatuses: Record<string, unknown> = {};
+
+      for (const name of jobNames) {
+        try {
+          jobStatuses[name] = await app.jobs.getJobStatus(name);
+        } catch {
+          jobStatuses[name] = {
+            lastRun: null,
+            lastStatus: null,
+            nextRun: null,
+            consecutiveFailures: 0,
+          };
+        }
+      }
+
+      healthResponse.jobs = jobStatuses;
+    }
+
+    return healthResponse;
   });
 }
