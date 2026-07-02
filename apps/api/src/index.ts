@@ -2,6 +2,7 @@ import Fastify from "fastify";
 import { corsPlugin } from "./plugins/cors.js";
 import { errorHandlerPlugin } from "./plugins/error-handler.js";
 import { cachePlugin } from "./plugins/cache.js";
+import jobsPlugin from "./plugins/jobs.js";
 import { healthRoutes } from "./routes/health.js";
 import { parkingRoutes } from "./routes/parking.js";
 
@@ -12,6 +13,7 @@ const app = Fastify({
 await app.register(corsPlugin);
 await app.register(errorHandlerPlugin);
 await app.register(cachePlugin);
+await app.register(jobsPlugin);
 app.register(healthRoutes);
 app.register(parkingRoutes, { prefix: "/api/v1/parking" });
 
